@@ -1,0 +1,47 @@
+{
+  "info": {
+    "_postman_id": "f01ef222-b837-4831-be00-d230ace129b3",
+    "name": "Shopping",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "49106766",
+    "_collection_link": "https://go.postman.co/collection/49106766-f01ef222-b837-4831-be00-d230ace129b3?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "addProduct",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"Wireless Mouse\",\r\n    \"description\": \"Ergonomic wireless mouse with adjustable DPI\",\r\n    \"price\": 799.99\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:8081/products/add",
+          "host": [
+            "localhost"
+          ],
+          "port": "8081",
+          "path": [
+            "products",
+            "add"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getById",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ]
+}
